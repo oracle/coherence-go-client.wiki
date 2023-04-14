@@ -41,7 +41,7 @@ representing the data model.
 
 See the [Documentation](https://pkg.go.dev/github.com/oracle/coherence-go-client) for more information.
 
-## Where Can I Find Examples?
+## Where Can I Find Code Examples?
 
 See the list of examples [here](https://github.com/oracle/coherence-go-client/tree/main/examples)](https://github.com/oracle/coherence-go-client/tree/main/examples).
 
