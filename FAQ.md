@@ -54,7 +54,8 @@ See the list of examples [here](https://github.com/oracle/coherence-go-client/tr
 
 ## What Other Clients Does Coherence Provide
 
-* Java (OOTB) with Coherence
+* [Java](https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/develop-remote-clients/using-coherence-java-grpc-client.html)
 * [JavaScript](https://github.com/oracle/coherence-js-client)
 * [C++](https://github.com/oracle/coherence-cpp-extend-client)
 * [.NET](https://github.com/oracle/coherence-dotnet-extend-client)
+* [REST](https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/develop-remote-clients/introduction-coherence-rest.html)
