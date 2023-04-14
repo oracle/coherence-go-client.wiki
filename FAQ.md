@@ -21,7 +21,7 @@ Yes, the Coherence Go Client fully supports Golang Generics when accessing Coher
 
 ## What Coherence API Features are Supported?
 
-* Familiar Map-like interface for manipulating cache entries including but not limited to:
+* Familiar Map-like operations for manipulating cache entries such as:
   * `Put`, `PutIfAbsent`, `PutAll`, `Get`, `GetAll`, `Remove`, `Clear`, `GetOrDefault`, `Replace`, `ReplaceMapping`, `Size`, `IsEmpty`
 * Cluster-side querying, aggregation and filtering of map entries
 * Cluster-side manipulation of map entries using EntryProcessors
