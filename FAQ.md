@@ -1,12 +1,12 @@
 ## What is the Coherence Go client?
 
-The Coherence Go client allows Go applications to act as cache clients to a Coherence Cluster using Google's gRPC framework for the network transport.
+The Coherence Go client allows Go applications to act as cache clients to a Coherence cluster using Google's gRPC framework for the network transport.
 
-## What versions of Golang are supported?
+## What versions of Go are supported?
 
 The Coherence Go client supports Go version 1.19 and above.
 
-> Note: Version 1.18 of Golang is not supported due to various generics bugs in Golang itself.
+> Note: Version 1.18 of Go is not supported due to various generics bugs in Go itself.
 
 ## What Coherence versions can I connect to?
 
@@ -17,7 +17,7 @@ The following Coherence versions are supported with a configured [gRPCProxy](htt
 
 ## Does the Coherence Go client support generics?
 
-Yes, the Coherence Go client fully supports Golang generics when accessing Coherence API's.
+Yes, the Coherence Go client fully supports Go generics when accessing Coherence API's.
 
 ## What Coherence API features are supported?
 
