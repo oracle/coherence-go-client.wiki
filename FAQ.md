@@ -36,7 +36,7 @@ Yes, the Coherence Go Client fully supports Golang Generics when accessing Coher
 By default, the Coherence Go Client serializes any keys and values to JSON and then stores them as JsonObjects in Coherence.
 This is usually sufficient for most applications where you are only accessing your data via the Go Client.
 
-If you wish to access your data via other clients such as Java, JavaScript or Python, you can use Java classes, known to Coherence server,
+If you wish to access your data via other clients such as Java, JavaScript, C++, .NET or Python, you can use Java classes, known to Coherence server,
 representing the data model. 
 
 See the [Documentation](https://pkg.go.dev/github.com/oracle/coherence-go-client) for more information.
@@ -56,6 +56,7 @@ See the list of examples [here](https://github.com/oracle/coherence-go-client/tr
 
 * [Java](https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/develop-remote-clients/using-coherence-java-grpc-client.html)
 * [JavaScript](https://github.com/oracle/coherence-js-client)
+* [Python - BETA](https://github.com/oracle/coherence-py-client)
 * [C++](https://github.com/oracle/coherence-cpp-extend-client)
 * [.NET](https://github.com/oracle/coherence-dotnet-extend-client)
 * [REST](https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/develop-remote-clients/introduction-coherence-rest.html)
