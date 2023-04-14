@@ -1,6 +1,6 @@
 <img src=https://oracle.github.io/coherence/assets/images/logo-red.png width="30%"><img>
 
-Welcome to the coherence-go-client wiki!
+## Coherence Go Client
 
 Please see the following or choose from the menu on the right.
 
