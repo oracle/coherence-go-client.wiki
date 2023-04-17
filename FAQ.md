@@ -65,7 +65,7 @@ We could use this example like below to test for a `nil` value or non-existence 
 ```
 if value, err = namedCache.Get(ctx, 1); err != nil {
     panic(err)
-    }
+}
 
 if value == nil {
    fmt.Println("Value for key 1 does not exist")
