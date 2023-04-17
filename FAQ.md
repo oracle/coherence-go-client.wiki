@@ -76,6 +76,7 @@ if value == nil {
 fmt.Println("Value for key 1 is", *value) 
 ```
 
+>Note: You could also use `ContainsKey` in this specific case.
 
 ## Where can I find code examples?
 
