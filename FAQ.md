@@ -55,7 +55,8 @@ For example, the definition of `Get()` is shown below, in which if you try to ge
 ```
 type NamedMap[K comparable, V any] interface {
 ...
-    // Get returns the value to which the specified key is mapped. V will be nil if there was no previous value.
+    // Get returns the value to which the specified key is mapped. V will be nil 
+    // if there was no previous value.
     Get(ctx context.Context, key K) (*V, error)
 ```
 
