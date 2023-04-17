@@ -40,7 +40,7 @@ If you wish to access your data via other clients such as Java, JavaScript, C++,
 
 See the [Documentation](https://pkg.go.dev/github.com/oracle/coherence-go-client) for more information.
 
-## What is the difference between NamedMap and NamedCache?
+## What is the difference between a NamedMap and NamedCache?
 
 `NamedMap` and `NamedCache` are identical except that `NamedCache` provides the `PutWithExpiry` function allowing you to expire cache entries. If you do not wish to expire entries, then just use `NamedMap` as entries will never expire.
 
