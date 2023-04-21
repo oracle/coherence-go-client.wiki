@@ -1,6 +1,6 @@
 ## What is the Coherence Go client?
 
-The Coherence Go client allows Go applications to act as cache clients to a Coherence cluster using Google's gRPC framework for the network transport.
+The Coherence Go client allows Go applications to act as cache clients to a Coherence cluster using gRPC for the network transport.
 
 ## What versions of Go are supported?
 
