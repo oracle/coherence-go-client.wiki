@@ -31,14 +31,14 @@ Yes, the Coherence Go client fully supports Go generics when accessing Coherence
   * session lifecycle events such as connected, disconnected, reconnected and closed
 * Support for storing Go structs as JSON as well as the ability to serialize to Java objects on the server for access from other Coherence language API's
 
-## How is data add via the Go client stored in Coherence?
+## How is data serialized and stored in Coherence?
 
 By default, the Coherence Go Client serializes any keys and values to JSON and then stores them as JsonObjects in Coherence.
 This is usually sufficient for most applications where you are only accessing your data via the Go Client.
 
 If you wish to access your data via other clients such as Java, JavaScript, C++, .NET or Python, you can use Java classes, known to Coherence server, representing the data model. 
 
-See the [Documentation](https://pkg.go.dev/github.com/oracle/coherence-go-client/coherence#hdr-Serializing_to_Java_Objects_on_the_Server) for more information.
+See the [Documentation](https://pkg.go.dev/github.com/oracle/coherence-go-client/coherence#hdr-Serializing_to_Java_objects_on_the_server) for more information.
 
 ## What is the difference between a NamedMap and NamedCache?
 
