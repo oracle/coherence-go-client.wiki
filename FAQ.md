@@ -38,7 +38,7 @@ This is usually sufficient for most applications where you are only accessing yo
 
 If you wish to access your data via other clients such as Java, JavaScript, C++, .NET or Python, you can use Java classes, known to Coherence server, representing the data model. 
 
-See the [Documentation](https://pkg.go.dev/github.com/oracle/coherence-go-client) for more information.
+See the [Documentation](https://pkg.go.dev/github.com/oracle/coherence-go-client/coherence#hdr-Serializing_to_Java_Objects_on_the_Server) for more information.
 
 ## What is the difference between a NamedMap and NamedCache?
 
