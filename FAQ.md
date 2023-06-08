@@ -78,6 +78,26 @@ fmt.Println("Value for key 1 is", *value)
 
 >Note: You could also use `ContainsKey` in this specific case.
 
+## What is the default timeout for operations and how can I change this?
+
+By default there is a 30000 millis (or 30 seconds) timeout for all operations that take a `Context`. This timeout is configured automatically on each API call if you do not specify a `Context` with a deadline, e.g. `context.Background()`. 
+
+> Note: This timeout is applied by creating a new `context.WithTimeout` on each API using the timeout configured in the session.
+
+If you specify a `Context` with a deadline, then your `Context` will be used for all calls.
+
+You can override the default timeout using the following:
+
+1. Specify timeout on creating a session
+  
+   `session, err = coherence.NewSession(ctx, coherence.WithSessionTimeout(time.Duration(5) * time.Second))`
+
+2. Set the `COHERENCE_SESSION_TIMEOUT` environment variable 
+
+   For example, set the session timeout to 20000 millis
+
+   `export COHERENCE_SESSION_TIMEOUT=20000`
+
 ## Where can I find code examples?
 
 * [Comprehensive Go client API examples](https://github.com/oracle/coherence-go-client/tree/main/examples)
