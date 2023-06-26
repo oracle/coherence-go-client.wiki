@@ -90,20 +90,40 @@ You can override the default timeout using the following:
 
 1. Specify timeout on creating a session
   
-   `session, err = coherence.NewSession(ctx, coherence.WithSessionTimeout(time.Duration(5) * time.Second))`
+   `session, err = coherence.NewSession(ctx, coherence.WithRequestTimeout(time.Duration(5) * time.Second))`
 
-2. Set the `COHERENCE_SESSION_TIMEOUT` environment variable 
+2. Set the `COHERENCE_CLIENT_REQUEST_TIMEOUT` environment variable 
 
    For example, set the session timeout to 20000 millis
 
-   `export COHERENCE_SESSION_TIMEOUT=20000`
+   `COHERENCE_CLIENT_REQUEST_TIMEOUT=20000 go run main.go`
+
+## Can I specify a timeout to connect to a session rather than failing fast?
+
+By default, if an endpoint is not ready, the Go client will fail-fast. You can change this behaviour by setting
+the option `coherence.WithReadyTimeout` to a value millis value greater than zero which will cause the Go client
+to wait until up to the timeout specified until it fails if no endpoint is available. 
+
+You can also use the environment variable `COHERENCE_READY_TIMEOUT`.
+
+For example, if you want to wait 5 seconds before raising an error when connecting, you can use:
+
+   `session, err = coherence.NewSession(ctx, coherence.WithReadyTimeout(time.Duration(5) * time.Second))`
+
+## Can I specify a timeout to wait for a session to be reconnected?
+
+You have the ability to control maximum amount of time, in milliseconds, a Session may remain in a disconnected state
+without successfully reconnecting. For this you use the option `coherence.WithDisconnectTimeout()` or the environment
+variable COHERENCE_SESSION_DISCONNECT_TIMEOUT.
+
+   `session, err = coherence.NewSession(ctx, coherence.WithDisconnectTimeout(time.Duration(30) * time.Second))`
 
 ## Where can I find code examples?
 
 * [Comprehensive Go client API examples](https://github.com/oracle/coherence-go-client/tree/main/examples)
 * [Coherence ToDo Client including Java, JavaScript, GraphQL and Go clients](https://github.com/coherence-community/todo-list-example)
 
-## How can i report a problem?
+## How can I report a problem?
 
 If you would like to raise an issue please see [here](https://github.com/oracle/coherence-go-client/issues/new/choose).
 
