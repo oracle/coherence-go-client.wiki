@@ -114,7 +114,7 @@ For example, if you want to wait 5 seconds before raising an error when connecti
 
 You have the ability to control maximum amount of time, in milliseconds, a Session may remain in a disconnected state
 without successfully reconnecting. For this you use the option `coherence.WithDisconnectTimeout()` or the environment
-variable COHERENCE_SESSION_DISCONNECT_TIMEOUT.
+variable `COHERENCE_SESSION_DISCONNECT_TIMEOUT`.
 
    `session, err = coherence.NewSession(ctx, coherence.WithDisconnectTimeout(time.Duration(30) * time.Second))`
 
