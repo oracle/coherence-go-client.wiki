@@ -18,4 +18,18 @@ code = Unavailable desc = connection error: desc = "transport: authentication ha
 You are trying to connect to a non TLS enabled gRPC Proxy using TLS. You should either specify `coherence.WithPlainText()` or correctly
 enable TLS. See [NewSession](https://pkg.go.dev/github.com/oracle/coherence-go-client/coherence#NewSession) for more information.
 
+### Receiving the error "Method not found: coherence.NamedCacheService/isReady" when calling IsReady()
+
+*Problem*
+
+The following error is returned when calling `IsReady()` on a NamedMap or NamedCache:
+
+```
+Method not found: coherence.NamedCacheService/isReady
+```
+
+*Solution*
+
+This message means that the gRPC proxy version does not support the `IsReady()` call. You must have CE versions 22.06.5+ or 23.03.1+ or 
+commercial version 14.1.1-2206-5+ which support `IsReady()`.
 
