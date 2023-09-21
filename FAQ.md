@@ -118,6 +118,10 @@ variable `COHERENCE_SESSION_DISCONNECT_TIMEOUT`.
 
    `session, err = coherence.NewSession(ctx, coherence.WithDisconnectTimeout(time.Duration(30) * time.Second))`
 
+## Can I enable Session debug logging?
+
+You can export the environment variable `COHERENCE_SESSION_DEBUG=true` to show additional session connection information.
+
 ## Where can I find code examples?
 
 * [Comprehensive Go client API examples](https://github.com/oracle/coherence-go-client/tree/main/examples)
