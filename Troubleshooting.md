@@ -33,3 +33,22 @@ Method not found: coherence.NamedCacheService/isReady
 This message means that the gRPC proxy version does not support the `IsReady()` call. You must have CE versions 22.06.5+ or 23.03.1+ or 
 commercial version 14.1.1-2206-5+ which support `IsReady()`.
 
+### Issues using NamedMap with Aggregators
+
+*Problem*
+
+If you have something similar to this and you are seeing compilation errors:
+```
+namedCache, err := coherence.GetNamedCache[int, Person](session, "aggregation-test")
+...
+values, err := coherence.Aggregate(ctx, namedMap, aggregators.Distinct(extractors.Extract[string]("department")))
+```
+
+*Solution*
+
+Due to limitations with Go generics, you must sometimes include all the type parameters for Aggregate and Invoke methods.
+
+```
+values, err := coherence.Aggregate[int, Person, []string](ctx, namedMap, aggregators.Distinct(extractors.Extract[string]("department")))
+```
+
