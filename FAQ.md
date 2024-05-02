@@ -12,7 +12,7 @@ The Coherence Go client supports Go version 1.19 and above.
 
 The following Coherence versions are supported with a configured [gRPCProxy](https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/develop-remote-clients/using-coherence-grpc-server.html).
 
-* Coherence CE versions 22.06.4+ and 23.03+
+* Coherence CE versions 22.06.4+ and 24.03+
 * Coherence Commercial versions 14.1.1.2206.4+
 
 ## Does the Coherence Go client support generics?
