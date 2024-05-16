@@ -122,6 +122,19 @@ variable `COHERENCE_SESSION_DISCONNECT_TIMEOUT`.
 
 You can export the environment variable `COHERENCE_SESSION_DEBUG=true` to show additional session connection information.
 
+You can also set `COHERENCE_RESOLVER_DEBUG=true` to show debug information when using the Coherence Resolver.
+
+## Can i load balance connections to Coherence gRPC Proxy servers?
+
+Yes, if you do not specify `-Dcoherence.grpc.server.port=1408` when starting Coherence, and leave it at the default of zero (0), Coherence will use ephemeral ports for the listen ports.  You can then use the following URL to specify to connect to the cluster port, usually 7574, and the gRPC ports will automatically be discovered by the configured gRPC resolver.
+
+   `COHERENCE_SERVER_ADDRESS=coherence:///server1:7574`
+
+OR
+
+   `session, err := coherence.NewSession(ctx, coherence.WithPlainText(), coherence.WithAddress("coherence:///localhost:7574"))`
+
+
 ## Where can I find code examples?
 
 * [Comprehensive Go client API examples](https://github.com/oracle/coherence-go-client/tree/main/examples)
