@@ -132,8 +132,9 @@ Yes, if you do not specify `-Dcoherence.grpc.server.port=1408` when starting Coh
 
 OR
 
-   `session, err := coherence.NewSession(ctx, coherence.WithPlainText(), coherence.WithAddress("coherence:///localhost:7574"))`
+   `session, err := coherence.NewSession(ctx, coherence.WithAddress("coherence:///localhost:7574"))`
 
+The gRPC connections will be load balanced across all gRPC endpoints in the cluster.
 
 ## Where can I find code examples?
 
