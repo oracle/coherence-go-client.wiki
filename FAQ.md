@@ -4,16 +4,14 @@ The Coherence Go client allows Go applications to act as cache clients to a Cohe
 
 ## What versions of Go are supported?
 
-The Coherence Go client supports Go version 1.19 and above.
-
-> Note: Version 1.18 of Go is not supported due to various generics bugs in Go itself.
+The latest version (v2.1.0) of the Coherence Go client supports Go version 1.23 and above.
 
 ## What Coherence versions can I connect to?
 
 The following Coherence versions are supported with a configured [gRPCProxy](https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/develop-remote-clients/using-coherence-grpc-server.html).
 
-* Coherence CE versions 22.06.4+ and 24.03+
-* Coherence Commercial versions 14.1.1.2206.4+
+* Coherence CE versions 22.06.4+, 24.03+, 25.03
+* Coherence Commercial versions 14.1.1.2206.4+, 14.1.2.0.0+
 
 ## Does the Coherence Go client support generics?
 
