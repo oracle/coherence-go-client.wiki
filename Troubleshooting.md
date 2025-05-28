@@ -67,5 +67,5 @@ This can indicate the re-connection attempt failed.
 
 *Solution*
 
-If you receive a no nil error from an API call, you should check if the session is closed via `session.IsClosed()` and if it
+If you receive a non-nil error from an API call, you should check if the session is closed via `session.IsClosed()` and if it
 is, you re-create the session with `coherence.NewSession` and re-initialize any caches via `coherence.GetNamedCache()`.
