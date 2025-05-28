@@ -52,3 +52,20 @@ Due to limitations with Go generics, you must sometimes include all the type par
 values, err := coherence.Aggregate[int, Person, []string](ctx, namedMap, aggregators.Distinct(extractors.Extract[string]("department")))
 ```
 
+### Reconnecting after a gRPC proxy restarts
+
+*Problem*
+
+If you are connecting via the `coherence:///host:port` server address, and you see the message in your logs:
+
+```bash
+2025/05/28 02:58:04 INFO Session [54759539-cffc-4dde-83ed-9f1c1cf95429] re-connected to address host:port (READY)
+2025/05/28 02:58:31 INFO Session [54759539-cffc-4dde-83ed-9f1c1cf95429] closed
+```
+
+This can indicate the re-connection attempt failed.
+
+*Solution*
+
+If you receive a no nil error from an API call, you should check if the session is closed via `session.IsClosed()` and if it
+is, you re-create the session with `coherence.NewSession` and re-initialize any caches via `coherence.GetNamedCache()`.
