@@ -118,9 +118,7 @@ variable `COHERENCE_SESSION_DISCONNECT_TIMEOUT`.
 
 ## Can I enable Session debug logging?
 
-You can export the environment variable `COHERENCE_SESSION_DEBUG=true` to show additional session connection information.
-
-You can also set `COHERENCE_RESOLVER_DEBUG=true` to show debug information when using the Coherence Resolver.
+You can export the environment variable `COHERENCE_LOG_LEVEL=DEBUG` to show additional session connection information.
 
 ## Can i load balance connections to Coherence gRPC Proxy servers?
 
